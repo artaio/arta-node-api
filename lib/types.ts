@@ -51,6 +51,7 @@ export type QuoteRequest = {
     postal_code?: (string | null) | undefined;
     country: string;
     title?: (string | null) | undefined;
+    location_type?: (('commercial' | 'residential') | null) | undefined;
     contacts?:
       | (
           | {
@@ -94,6 +95,7 @@ export type QuoteRequest = {
     postal_code?: (string | null) | undefined;
     country: string;
     title?: (string | null) | undefined;
+    location_type?: (('commercial' | 'residential') | null) | undefined;
     contacts?:
       | (
           | {
@@ -792,6 +794,7 @@ export type Shipment = {
     postal_code?: (string | null) | undefined;
     country: string;
     title?: (string | null) | undefined;
+    location_type?: (('commercial' | 'residential') | null) | undefined;
     contacts?:
       | (
           | {
@@ -885,6 +888,7 @@ export type Shipment = {
     postal_code?: (string | null) | undefined;
     country: string;
     title?: (string | null) | undefined;
+    location_type?: (('commercial' | 'residential') | null) | undefined;
     contacts?:
       | (
           | {
@@ -1664,6 +1668,7 @@ export type HostedSession = {
         postal_code?: (string | null) | undefined;
         country: string;
         title?: (string | null) | undefined;
+        location_type?: (('commercial' | 'residential') | null) | undefined;
         contacts?:
           | (
               | {
@@ -2161,6 +2166,7 @@ export type HostedSession = {
     postal_code?: (string | null) | undefined;
     country: string;
     title?: (string | null) | undefined;
+    location_type?: (('commercial' | 'residential') | null) | undefined;
     contacts?:
       | (
           | {
@@ -2579,6 +2585,7 @@ export type ArtaLocation = {
   postal_code?: (string | null) | undefined;
   country: string;
   title?: (string | null) | undefined;
+  location_type?: (('commercial' | 'residential') | null) | undefined;
   contacts?:
     | (
         | {
@@ -3830,6 +3837,7 @@ export type QuoteRequestListItem = {
     postal_code?: (string | null) | undefined;
     country: string;
     title?: (string | null) | undefined;
+    location_type?: (('commercial' | 'residential') | null) | undefined;
     contacts?:
       | (
           | {
@@ -3873,6 +3881,7 @@ export type QuoteRequestListItem = {
     postal_code?: (string | null) | undefined;
     country: string;
     title?: (string | null) | undefined;
+    location_type?: (('commercial' | 'residential') | null) | undefined;
     contacts?:
       | (
           | {
@@ -4320,6 +4329,7 @@ export type InboundHostedSession = {
     postal_code?: (string | null) | undefined;
     country: string;
     title?: (string | null) | undefined;
+    location_type?: (('commercial' | 'residential') | null) | undefined;
     contacts?:
       | (
           | {
@@ -4817,6 +4827,7 @@ export type InboundHostedSession = {
         postal_code?: (string | null) | undefined;
         country: string;
         title?: (string | null) | undefined;
+        location_type?: (('commercial' | 'residential') | null) | undefined;
         contacts?:
           | (
               | {

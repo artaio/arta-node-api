@@ -10,6 +10,8 @@ export type AccessRestriction =
   | 'stairs_only'
   | 'steep_gradient';
 
+export type LocationType = 'commercial' | 'residential';
+
 export type PaymentProcessType = 'checkout' | 'checkout_direct' | 'invoicing';
 export type QuoteRequestStatus =
   | 'cancelled'

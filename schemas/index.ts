@@ -65,6 +65,9 @@ export const accessRetrictionSchema = z.enum([
   'steep_gradient',
 ]);
 
+// Whether a location is a home or a business. Null on a location when it was not given.
+export const locationTypeSchema = z.enum(['commercial', 'residential']);
+
 const packingSubTypeSchema = z.enum([
   'alcohol_case',
   'lay_flat_wine_box',
@@ -578,6 +581,7 @@ export const artaLocationSchema = z.object({
   postal_code: z.string().nullish(),
   country: z.string(),
   title: z.string().nullish(),
+  location_type: locationTypeSchema.nullish(),
   contacts: z.array(contactSchema).nullish(),
   estimated_country: z.string().optional(),
   estimated_region: z.string().optional(),

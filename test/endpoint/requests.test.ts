@@ -74,6 +74,37 @@ describe('tests quote requests Arta endpoint', () => {
     });
   });
 
+  it('should send location types on the origin and destination', async () => {
+    // Typed, so the test fails to compile if the field drops out of the generated types.
+    const payload: QuoteRequestCreateBody = {
+      origin: {
+        country: 'US',
+        postal_code: '11249',
+        location_type: 'commercial',
+      },
+      destination: {
+        country: 'US',
+        postal_code: '90024',
+        location_type: 'residential',
+      },
+      objects: [
+        {
+          subtype: 'painting_unframed',
+          width: 16,
+          height: 20,
+          value: 100,
+          value_currency: 'USD',
+        },
+      ],
+    };
+
+    await helper.testCreate(payload, 'request', {
+      path,
+      clientMock,
+      endpoint,
+    });
+  });
+
   it('should have a custom methods', async () => {
     await endpoint.cancel('123');
     expect(clientMock.patch).toHaveBeenCalledWith(

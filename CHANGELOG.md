@@ -1,3 +1,10 @@
+# [1.15.0](https://github.com/artaio/arta-node-api/compare/v1.14.0...v1.15.0) (2026-12-03)
+
+
+### Features
+
+* add location_type to locations ([#102](https://github.com/artaio/arta-node-api/issues/102)) ([91022cb](https://github.com/artaio/arta-node-api/commit/91022cb5e4b75290b5d733de113c0a5210842ff5))
+
 # [1.14.0](https://github.com/artaio/arta-node-api/compare/v1.13.0...v1.14.0) (2026-11-26)
 
 
